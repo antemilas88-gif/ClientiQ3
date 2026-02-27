@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClientiQ - Concierge usluge, organizacija događaja i putničko savjetovanje</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            line-height: 1.6; 
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        header { 
+            background: rgba(255,255,255,0.95); 
+            backdrop-filter: blur(10px); 
+            padding: 2rem 0; 
+            text-align: center; 
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        h1 { 
+            font-size: 2.5rem; 
+            color: #2c3e50; 
+            margin-bottom: 0.5rem; 
+            font-weight: 700;
+        }
+        .subtitle { 
+            font-size: 1.2rem; 
+            color: #7f8c8d; 
+            max-width: 800px; 
+            margin: 0 auto;
+        }
+        section { 
+            background: white; 
+            margin: 2rem 0; 
+            padding: 2.5rem; 
+            border-radius: 15px; 
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        h2 { 
+            color: #2c3e50; 
+            font-size: 1.8rem; 
+            margin-bottom: 1.5rem; 
+            text-align: center;
+        }
+        table { 
+            width: 100%; 
+            border-collapse: collapse; 
+            margin: 1.5rem 0; 
+            font-size: 0.95rem;
+        }
+        th, td { 
+            padding: 1rem; 
+            text-align: left; 
+            border-bottom: 1px solid #ecf0f1;
+        }
+        th { 
+            background: #3498db; 
+            color: white; 
+            font-weight: 600;
+        }
+        tr:nth-child(even) { background: #f8f9fa; }
+        tr:hover { background: #e8f4f8; }
+        ul { list-style: none; padding-left: 0; }
+        ul li { 
+            padding: 0.8rem 0; 
+            position: relative; 
+            padding-left: 2rem;
+        }
+        ul li::before { 
+            content: "✓"; 
+            color: #27ae60; 
+            font-weight: bold; 
+            font-size: 1.2rem; 
+            position: absolute; 
+            left: 0;
+        }
+        .form-section { 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+            color: white;
+        }
+        .form-group { 
+            margin-bottom: 1.5rem; 
+        }
+        label { 
+            display: block; 
+            margin-bottom: 0.5rem; 
+            font-weight: 600;
+        }
+        input, select, textarea { 
+            width: 100%; 
+            padding: 0.8rem; 
+            border: none; 
+            border-radius: 8px; 
+            font-size: 1rem;
+        }
+        textarea { resize: vertical; min-height: 100px; }
+        .btn { 
+            background: #e74c3c; 
+            color: white; 
+            padding: 1rem 2.5rem; 
+            border: none; 
+            border-radius: 50px; 
+            font-size: 1.1rem; 
+            font-weight: 600; 
+            cursor: pointer; 
+            transition: all 0.3s;
+            display: block; 
+            margin: 2rem auto 0;
+        }
+        .btn:hover { 
+            background: #c0392b; 
+            transform: translateY(-2px); 
+            box-shadow: 0 10px 25px rgba(231,76,60,0.4);
+        }
+        @media (max-width: 768px) {
+            .container { padding: 10px; }
+            h1 { font-size: 2rem; }
+            section { padding: 1.5rem; margin: 1rem 0; }
+            table { font-size: 0.85rem; }
+            th, td { padding: 0.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>ClientiQ</h1>
+            <p class="subtitle">Vaš pouzdani partner za concierge usluge, organizaciju događaja i putničko savjetovanje u Hrvatskoj i Europi</p>
+        </header>
+
+        <section>
+            <h2>🧑‍💼 Usluge za poslovne klijente</h2>
+            <p>Savjetujemo tvrtke u optimizaciji: prikupljamo ponude za hotele, prijevoz, restorane i ture uz detaljnu usporedbu – dostupno jednokratno ili fleksibilno preko godišnjih paušala po potrebi. Specijalizacija uključuje concierge usluge za seminare, korporativne evente, domjenke, networking večere, sportske događaje i poslovna putovanja – "ključ u ruke" planiranje bez izvedbe.</p>
+            
+            <h3>💎 Godišnji paušali (3 razreda, plaćanje mjesečno)</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Razred</th>
+                        <th>Cijena</th>
+                        <th>Konzultacije</th>
+                        <th>Ponude po zahtjevu</th>
+                        <th>Dodatne pogodnosti</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Osnovni</strong></td>
+                        <td>100 €/mj</td>
+                        <td>Do 12 godišnje</td>
+                        <td>3 po zahtjevu</td>
+                        <td>24h prioritet, analiza i osnovno planiranje</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Standardni</strong></td>
+                        <td>200 €/mj</td>
+                        <td>Do 24 godišnje</td>
+                        <td>5 po zahtjevu</td>
+                        <td>Usporedba, mjesečni izvještaji, podrška za timove do 10 članova</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Premium</strong></td>
+                        <td>400 €/mj</td>
+                        <td>Neograničene</td>
+                        <td>Neograničene</td>
+                        <td>Custom itinerari, networking s dobavljačima, kvartalni review, podrška za evente preko 20 sudionika</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>👤 Usluge za privatne osobe</h2>
+            <p>Nudimo concierge savjetovanje: prikupljanje ponuda za hotele, privatne ture, restorane, limuzine ili jahte – vi birate i plaćate direktno. Fokus na vjenčanja, privatne zabave, lifestyle usluge, sportske događaje i evente na jedinstvenim lokacijama.</p>
+        </section>
+
+        <section>
+            <h2>🎯 Naši prioriteti</h2>
+            <ul>
+                <li>Putovanja u Europi: Stručni itinerari s provjerenim partnerima – samo savjeti i ponude</li>
+                <li>Eventi i festivali: Savjeti za sajmove, koncerte, sportske događaje i druge evente uz loyalty programe</li>
+                <li>Efikasnost: Brza analiza prijevoza i smještaja – premium podrška bez briga</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>💡 Inovativni pristup</h2>
+            <p>ClientiQ koristi moderni pristup temeljen na digitalnoj transformaciji – personalizirane dashboardove za praćenje Vaših projekata. Naš model nudi transparentnost i prilagodbu Vašim specifičnim potrebama.</p>
+        </section>
+
+        <section>
+            <h2>🤝 Osobni pristup</h2>
+            <p>Svaki klijent dobiva individualni pristup – detaljno razumijemo Vaše potrebe i prilagođavamo rješenja. Naš tim osigurava brzi odgovor i precizne preporuke za maksimalnu uštedu vremena.</p>
+        </section>
+
+        <section class="form-section">
+            <h2>📞 Kontaktirajte nas</h2>
+            <p style="text-align: center; font-size: 1.1rem; margin-bottom: 2rem;">Ispunite formu za <strong>besplatnu analizu</strong>:</p>
+            
+            <form>
+                <div class="form-group">
+                    <label for="ime">Ime i prezime</label>
+                    <input type="text" id="ime" name="ime" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="telefon">Telefon</label>
+                    <input type="tel" id="telefon" name="telefon" required>
+                </div>
+                <div class="form-group">
+                    <label for="usluga">Vrsta usluge</label>
+                    <select id="usluga" name="usluga" required>
+                        <option value="">Odaberite uslugu</option>
+                        <option value="poslovni">Poslovni paušal</option>
+                        <option value="jednokratno">Jednokratno savjetovanje</option>
+                        <option value="privatne">Privatne usluge</option>
+                        <option value="drugo">Drugo</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="poruka">Poruka</label>
+                    <textarea id="poruka" name="poruka" placeholder="Opišite Vaše potrebe..."></textarea>
+                </div>
+                <button type="submit" class="btn">Pošalji zahtjev</button>
+            </form>
+            <p style="text-align: center; margin-top: 1rem; font-size: 1rem;">
+                Dobivate odgovor u 24h s personaliziranim prijedlogom.
+            </p>
+        </section>
+    </div>
+
+    <script>
+        // Jednostavna forma validacija i submit
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Hvala! Vaš zahtjev je poslan. Kontaktirat ćemo Vas u roku od 24h.');
+        });
+    </script>
+</body>
+</html>
